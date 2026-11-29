@@ -65,7 +65,7 @@ export const en = {
     steps: [
       {
         name: 'Drag',
-        body: 'Pick from 152 built-in nodes, or double-click the canvas and type to search nodes and presets.',
+        body: 'Pick from 159 built-in nodes, or double-click the canvas and type to search nodes and presets.',
       },
       {
         name: 'Wire',

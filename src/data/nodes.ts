@@ -18,9 +18,9 @@ export const categories: Category[] = [
     nodes: [
       'Dataset', 'ImageFolderDataset', 'DataLoader', 'DatasetBatch', 'Transform', 'HuggingFaceDataset',
       'KaggleDataset', 'TensorInput', 'TextInput', 'CSVReader', 'ColumnSelector', 'RowSelector', 'Normalize',
-      'SyntheticDataset', 'SyntheticShapes', 'SyntheticSegmentation', 'SyntheticSequence', 'TrainTestSplit',
+      'SyntheticDataset', 'SyntheticShapes', 'SyntheticSegmentation', 'SyntheticSequence', 'TrainTestSplit', 'KFoldSplit', 'DatasetSplit',
       'ResizeTransform', 'ToTensorTransform', 'NormalizeTransform', 'RandomCrop', 'RandomHorizontalFlip',
-      'RandomRotation', 'ColorJitter', 'RandAugment', 'ComposeTransform',
+      'RandomRotation', 'ColorJitter', 'RandAugment', 'ComposeTransform', 'TensorDataset',
     ],
   },
   { id: 'dataflow', name: { en: 'Data Flow', zh: '資料流' }, color: '#ff6f00', nodes: ['Map', 'Reduce', 'Switch'] },
@@ -65,7 +65,7 @@ export const categories: Category[] = [
     nodes: [
       'DQN', 'PPO', 'EnvWrapper', 'RewardModel', 'KLDivergence', 'PolicyRollout', 'PPOClipObjective',
       'GroupRelativeAdvantage', 'Discount', 'GridWorldEnv', 'PreferenceDataset', 'BradleyTerryLoss',
-      'BradleyTerryTrain',
+      'BradleyTerryTrain', 'RLTrainingLoop',
     ],
   },
   {
@@ -80,14 +80,14 @@ export const categories: Category[] = [
     color: '#f59e0b',
     nodes: [
       'KNN', 'LinearRegression', 'LogisticRegression', 'DecisionTreeClassifier', 'RandomForestClassifier',
-      'SVMClassifier', 'MLPClassifier', 'Accuracy',
+      'SVMClassifier', 'MLPClassifier', 'Accuracy', 'RegressionMetrics',
     ],
   },
   {
     id: 'training',
     name: { en: 'Training', zh: '訓練' },
     color: '#f66358',
-    nodes: ['Optimizer', 'Loss', 'TrainingLoop', 'EvaluateModel', 'LRScheduler', 'SequentialModel', 'BackwardOnce'],
+    nodes: ['Optimizer', 'Loss', 'TrainingLoop', 'EvaluateModel', 'LRScheduler', 'SequentialModel', 'BackwardOnce', 'FreezeParameters'],
   },
   {
     id: 'normalization',
@@ -101,7 +101,7 @@ export const categories: Category[] = [
     color: '#838fcf',
     nodes: [
       'Add', 'MatMul', 'Mean', 'Multiply', 'ScalarMultiply', 'Permute', 'Softmax', 'Argmax', 'Split', 'Squeeze',
-      'Stack', 'TensorCreate', 'Unsqueeze', 'MaskedFill',
+      'Stack', 'TensorCreate', 'Unsqueeze', 'MaskedFill', 'TensorStats',
     ],
   },
   {
