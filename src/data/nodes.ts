@@ -54,7 +54,7 @@ export const categories: Category[] = [
   },
   {
     id: 'diffusion',
-    name: { en: 'Diffusion', zh: 'Diffusion' },
+    name: { en: 'Diffusion', zh: '擴散模型' },
     color: '#ee60a6',
     nodes: ['Upsample', 'TimestepEmbedding', 'Lerp', 'GaussianNoise', 'DDPMSampler', 'DiffusionUNet', 'DiffusionTrainingLoop'],
   },
@@ -76,7 +76,7 @@ export const categories: Category[] = [
   },
   {
     id: 'classical',
-    name: { en: 'Classical', zh: '經典 ML' },
+    name: { en: 'Classical', zh: '經典機器學習' },
     color: '#f59e0b',
     nodes: [
       'KNN', 'LinearRegression', 'LogisticRegression', 'DecisionTreeClassifier', 'RandomForestClassifier',
