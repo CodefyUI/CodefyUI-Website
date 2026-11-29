@@ -30,6 +30,7 @@ Node 22.12 or newer.
 | `src/scripts/site.ts` | Nav, tour and ship rotators, node filter, Edu-ColumnStats, copy buttons, tabs |
 | `src/styles/global.css` | Tokens (the editor's own surface ladder) and all styles |
 | `scripts/og/` | Renders `public/og*.png` and the app icons with Playwright (`node scripts/og/render.mjs`) |
+| `scripts/harden.mjs` | Runs after every build: writes a Content-Security-Policy `<meta>` into each page (with the hash of each inline script) and adds `rel="noopener noreferrer"` to links to other origins |
 | `scripts/shots.mjs` | Screenshots at four viewports for design review (`node scripts/shots.mjs http://localhost:4321`) |
 | `scripts/fit-test.mjs` | Checks every screen fits one viewport at common 16:9 sizes, in both locales |
 | `scripts/demo-test.mjs`, `scripts/draw-test.mjs`, `scripts/tour-test.mjs` | Interaction checks for the hero graph and the tour |
@@ -47,3 +48,8 @@ as the source and `www.codefyui.com` as the custom domain, and Cloudflare DNS ha
 
 GitHub Pages cannot set response headers or redirect rules, so the short links `/zh`, `/docs`
 and `/github` are generated as redirect pages by Astro (`redirects` in `astro.config.mjs`).
+For the same reason the security policy is a `<meta http-equiv="Content-Security-Policy">`
+written by `scripts/harden.mjs`. A new inline `<script>` is hashed automatically; anything loaded
+from another origin (a font, a script, an embed, a `fetch`) needs the policy in that file widened.
+The workflow's actions are pinned to commit SHAs; to update one, resolve the new tag with
+`gh api repos/<owner>/<action>/git/ref/tags/<tag>` and replace both the SHA and the comment.

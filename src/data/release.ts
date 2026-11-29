@@ -2,7 +2,7 @@
 // and the star count. A failed request (offline build, rate limit) falls back
 // to the last known tag and hides the count. CI rebuilds daily to keep both fresh.
 const REPO = 'https://api.github.com/repos/CodefyUI/CodefyUI';
-const FALLBACK = { tag: '2.8.9', url: 'https://github.com/CodefyUI/CodefyUI/releases/tag/2.8.9' };
+const FALLBACK = { tag: '3.5.0', url: 'https://github.com/CodefyUI/CodefyUI/releases/tag/3.5.0' };
 
 async function gh<T>(path: string): Promise<T | null> {
   try {

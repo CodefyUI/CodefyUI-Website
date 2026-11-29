@@ -12,6 +12,7 @@ export const en = {
     label: 'Main',
     editor: 'Editor',
     nodes: 'Nodes',
+    learn: 'Learn',
     teaching: 'Teaching',
     ship: 'Ship',
     docs: 'Docs',
@@ -65,7 +66,7 @@ export const en = {
     steps: [
       {
         name: 'Drag',
-        body: 'Pick from 152 built-in nodes, or double-click the canvas and type to search nodes and presets.',
+        body: 'Pick from 159 built-in nodes, or double-click the canvas and type to search nodes and presets.',
       },
       {
         name: 'Wire',
@@ -91,6 +92,51 @@ export const en = {
     count: (n: number, c: number) => `${n} nodes in ${c} categories`,
     filterLabel: 'Filter nodes by category',
     reference: 'Open the node reference',
+  },
+  learn: {
+    title: 'Learn AI by looking inside it.',
+    lead:
+      'A model stops being a black box when you can click on it. CodefyUI shows what every layer did to the numbers, so a student learns from the run in front of them, not from a diagram.',
+    studentsTitle: 'A student’s first hour',
+    students: [
+      {
+        name: 'See every tensor’s shape',
+        body: 'Run a graph and click any node. The Inspector shows the shape, dtype, min, max and mean of what went in and what came out, with the changed cells coloured.',
+      },
+      {
+        name: 'Run real examples',
+        body: 'Open a working graph from the gallery, from a CNN on MNIST to a local RAG, and run it as it is before changing anything.',
+      },
+      {
+        name: 'Change one thing and compare',
+        body: 'Edit one parameter and run again. Only that node and what follows it re-run, and earlier runs stay in the Runs panel.',
+      },
+      {
+        name: 'Ask the Copilot to explain',
+        body: 'In Ask mode, Copilot reads the open graph and explains what it does, and it cannot change the canvas.',
+      },
+    ],
+    teachersTitle: 'What a teacher gets',
+    teachers: [
+      {
+        name: 'Teaching plugins',
+        body: 'Packs that follow a textbook module by module, with Edu nodes that show one idea as a row of named steps.',
+      },
+      {
+        name: 'One server or one install each',
+        body: 'Serve one instance to the room over the LAN, or install it on every laptop. A shared instance has no student accounts, so read the shared-instance guide first.',
+      },
+      {
+        name: 'Labs as git projects',
+        body: 'Hand out a lab as a project repository. Students clone it and open it with cdui start --project, and cdui project restore installs the plugins it pins.',
+      },
+      {
+        name: 'A model that stays in the room',
+        body: 'Point Copilot at a local OpenAI-compatible server such as Ollama or LM Studio, so prompts and graphs go to a model on your own hardware instead of a cloud provider.',
+      },
+    ],
+    sharedGuide: 'Shared instances',
+    projectsGuide: 'Project directories',
   },
   teaching: {
     title: 'Made to be taught with.',
@@ -131,7 +177,7 @@ export const en = {
       },
       {
         name: 'Keep it in git',
-        body: 'The Source Control tab stages, commits, branches, pulls and pushes a project directory without leaving the editor.',
+        body: 'A project is a git repository. Graphs are saved as folders, one file per node, so a diff shows the parameter that changed. The Source Control tab stages, commits, branches, pulls and pushes without leaving the editor.',
         link: 'usage/source-control',
       },
       {
@@ -145,7 +191,7 @@ export const en = {
   },
   examples: {
     title: 'Start from a graph that already works.',
-    lead: 'Example graphs open as tabs. Run one as it is, then take it apart.',
+    lead: 'Example graphs open as tabs. The gallery is tagged by what you want to do, practical examples first. Run one as it is, then take it apart.',
     groups: [
       {
         name: 'Model architectures',
@@ -158,13 +204,13 @@ export const en = {
         name: 'Hands-on',
         items: [
           'Train a CNN on MNIST',
-          'Train ResNet-18 on CIFAR-10',
+          'Find a learning rate',
+          'Split and check for leaks',
+          'Five seeds, mean and spread',
+          'Transfer with a frozen backbone',
           'king − man + woman ≈ queen',
           'Fully local RAG',
-          'Pretrain an LM on TinyStories',
           'Forward diffusion on a digit',
-          'Mixture-of-experts routing',
-          'Train a VLA on PushWorld',
         ],
       },
     ],
@@ -178,7 +224,7 @@ export const en = {
     pluginsBody:
       'Install packs from the Plugin Center or the terminal. Third-party packs come from GitHub, pinned to a commit and checked before they load.',
     copilot:
-      'Graph Copilot, a community plugin, builds and edits graphs through chat with OpenAI, Claude, OpenRouter or a local model.',
+      'Copilot, an official plugin, is an agent in a side panel. It follows Agent Skills, builds and edits graphs, and runs them only after you approve, with OpenAI, ChatGPT, Claude, OpenRouter or a local model.',
     template: 'Fork the plugin template',
     customDocs: 'Custom node guide',
   },

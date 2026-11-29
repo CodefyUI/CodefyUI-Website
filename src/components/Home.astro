@@ -192,6 +192,43 @@ const arrow = `<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9L9 3M4 3
     </div>
   </section>
 
+  <!-- ============================================================ 5 learners and teachers -->
+  <section class="screen learn" id="learn" aria-labelledby="learn-title">
+    <div class="wrap split split--4-8">
+      <div class="split__side">
+        <h2 class="h-section" id="learn-title">{t.learn.title}</h2>
+        <p class="lead lead--sm">{t.learn.lead}</p>
+        <div class="extend__links">
+          <a class="link" href={`${docs}usage/shared-instances`}>{t.learn.sharedGuide}<Fragment set:html={arrow} /></a>
+          <a class="link" href={`${docs}usage/project-directories`}>{t.learn.projectsGuide}<Fragment set:html={arrow} /></a>
+        </div>
+      </div>
+      <div class="split__main learn__cols">
+        {
+          [
+            { title: t.learn.studentsTitle, items: t.learn.students, key: 's' },
+            { title: t.learn.teachersTitle, items: t.learn.teachers, key: 't' },
+          ].map((col) => (
+            <div class="learn__col">
+              <h3>{col.title}</h3>
+              <ol class="learn__list">
+                {col.items.map((it, i) => (
+                  <li>
+                    <span class="learn__n" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                    <div>
+                      <span class="learn__name">{it.name}</span>
+                      <p>{it.body}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
   <!-- ============================================================ 5 teaching -->
   <section class="screen paper teach" id="teaching" aria-labelledby="teach-title">
     <div class="wrap teach__grid">
