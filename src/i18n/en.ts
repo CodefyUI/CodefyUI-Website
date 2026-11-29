@@ -2,7 +2,7 @@ export const en = {
   lang: 'en',
   htmlLang: 'en',
   meta: {
-    title: 'CodefyUI — Deep learning you can see inside',
+    title: 'CodefyUI: Deep learning you can see inside',
     description:
       'CodefyUI is an open-source, node-based deep learning builder. Wire CNN, RNN, Transformer, LLM, diffusion and RL models on a canvas, run them on CPU or GPU, and inspect every tensor.',
     ogAlt: 'A CodefyUI graph: TensorInput, Conv2dExplicit, Activation, MaxPool2d and Visualize nodes wired together.',
@@ -26,7 +26,7 @@ export const en = {
   hero: {
     title: ['Deep learning', 'you can see inside.'],
     lead:
-      'CodefyUI is an open-source, node-based builder for deep learning. Drag layers onto a canvas, wire them into a graph, press Run, then click any node to see the exact numbers that came out of it.',
+      'CodefyUI is an open-source, node-based builder for deep learning. Drag layers onto a canvas, wire them into a graph, press Run, then click any node to see the numbers it produced.',
     ctaInstall: 'Install CodefyUI',
     ctaDocs: 'Read the docs',
     cue: 'Run the graph',
@@ -78,7 +78,7 @@ export const en = {
       },
       {
         name: 'Inspect',
-        body: 'Every node’s output is recorded. Compare input and output cell by cell, capture gradients, follow the loss live.',
+        body: 'Every node’s output is recorded. Compare input and output cell by cell, capture gradients and watch the loss curve as it trains.',
       },
     ],
     alt: 'A recreation of the CodefyUI editor training a CNN on MNIST: the node library on the left, the graph in the middle, the execution log below.',
@@ -87,7 +87,7 @@ export const en = {
   nodes: {
     title: 'Every node, by name.',
     lead:
-      'The built-in library spans classical ML, CNNs, sequence models, transformers, LLMs, diffusion, reinforcement learning and vision-language-action models. Each category keeps its colour on the canvas.',
+      'The built-in library covers classical ML, CNNs, sequence models, transformers, LLMs, diffusion, reinforcement learning and vision-language-action models. Each category keeps its colour on the canvas.',
     all: 'All',
     count: (n: number, c: number) => `${n} nodes in ${c} categories`,
     filterLabel: 'Filter nodes by category',
@@ -105,11 +105,11 @@ export const en = {
       },
       {
         name: 'Run real examples',
-        body: 'Open a working graph from the gallery, from a CNN on MNIST to a local RAG, and run it as it is before changing anything.',
+        body: 'Open a working graph from the Template Gallery, such as a CNN on MNIST or a local RAG, and run it as it is before changing anything.',
       },
       {
         name: 'Change one thing and compare',
-        body: 'Edit one parameter and run again. Only that node and what follows it re-run, and earlier runs stay in the Runs panel.',
+        body: 'Edit one parameter and run again. Only that node and what follows it re-run, and earlier runs stay in the Runs tab.',
       },
       {
         name: 'Ask the Copilot to explain',
@@ -139,9 +139,9 @@ export const en = {
     projectsGuide: 'Project directories',
   },
   teaching: {
-    title: 'Made to be taught with.',
+    title: 'Built for teaching.',
     lead:
-      'CodefyUI grew up in the classroom. Plugin packs follow a textbook module by module, and every Edu node breaks one idea into named steps that the Teaching Inspector shows a row at a time.',
+      'CodefyUI is built for teaching. Plugin packs follow a textbook module by module, and every Edu node splits one idea into named steps that the Teaching Inspector shows a row at a time.',
     demoTitle: 'Edu-ColumnStats',
     demoBody: 'Population standard deviation, one step per row. Edit the column and watch each step recompute.',
     column: 'column',
@@ -162,8 +162,8 @@ export const en = {
     learnMore: 'How the Teaching Inspector works',
   },
   ship: {
-    title: 'When the graph works, put it to work.',
-    lead: 'The same graph you sketched in a lesson can run overnight, answer HTTP requests and live in git.',
+    title: 'A finished graph keeps working after the lesson.',
+    lead: 'A graph you built in a lesson can run overnight, answer HTTP requests and be versioned in git.',
     items: [
       {
         name: 'Queue runs and sweeps',
@@ -191,7 +191,7 @@ export const en = {
   },
   examples: {
     title: 'Start from a graph that already works.',
-    lead: 'Example graphs open as tabs. The gallery is tagged by what you want to do, practical examples first. Run one as it is, then take it apart.',
+    lead: 'Example graphs open as tabs. The Template Gallery is tagged by what you want to do, practical examples first. Run one as it is, then take it apart.',
     groups: [
       {
         name: 'Model architectures',
@@ -214,12 +214,12 @@ export const en = {
         ],
       },
     ],
-    gallery: 'Browse the examples gallery',
+    gallery: 'Browse the Template Gallery',
   },
   extend: {
     title: 'A new node is one Python file.',
     lead:
-      'Subclass BaseNode, declare ports and parameters, and drop the file into custom_nodes. Reload, and it appears in the library with its own card.',
+      'Subclass BaseNode, declare ports and parameters, and drop the file into custom_nodes. After a reload, it appears in the node library with its own card.',
     pluginsTitle: 'Plugins',
     pluginsBody:
       'Install packs from the Plugin Center or the terminal. Third-party packs come from GitHub, pinned to a commit and checked before they load.',
@@ -260,7 +260,7 @@ export const en = {
   },
   notFound: {
     title: 'Page not found',
-    body: 'Nothing is wired to this address. The graph starts at the home page.',
+    body: 'No page exists at this address.',
     home: 'Go to the home page',
   },
 };
