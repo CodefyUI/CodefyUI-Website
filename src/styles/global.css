@@ -1441,7 +1441,7 @@ p {
   margin: 0;
   padding: 0;
   list-style: none;
-  font-size: clamp(0.95rem, min(1.45vw, 2.35vh), 1.85rem);
+  font-size: clamp(0.95rem, min(1.45vw, 2.25vh), 1.75rem);
   line-height: 1.24;
   font-weight: 560;
   letter-spacing: -0.02em;
@@ -1917,6 +1917,53 @@ p {
   border-bottom: 1px solid var(--line);
   font-size: clamp(0.95rem, min(1.1vw, 2vh), 1.125rem);
   color: var(--ink);
+}
+
+/* ---------------------------------------------------------------- learn */
+.learn__cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 2.6vw, 48px);
+  align-self: center;
+}
+.learn__col h3 {
+  font-size: var(--fs-3);
+  margin: 0 0 clamp(6px, 1.2vh, 12px);
+}
+.learn__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.learn__list li {
+  display: grid;
+  grid-template-columns: 2.4em minmax(0, 1fr);
+  gap: 0 10px;
+  padding: clamp(8px, 1.5vh, 14px) 0;
+  border-bottom: 1px solid var(--line);
+}
+.learn__n {
+  font-family: var(--mono);
+  font-size: var(--fs-xs);
+  color: var(--tensor);
+  padding-top: 0.25em;
+}
+.learn__name {
+  display: block;
+  font-weight: 600;
+  color: var(--ink);
+  font-size: clamp(0.95rem, min(1.05vw, 2vh), 1.0625rem);
+}
+.learn__list p {
+  margin: 4px 0 0;
+  font-size: var(--fs-sm);
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+@media (max-width: 720px) {
+  .learn__cols {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 
 /* ---------------------------------------------------------------- extend */

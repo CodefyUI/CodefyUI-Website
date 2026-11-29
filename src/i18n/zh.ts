@@ -14,6 +14,7 @@ export const zh: Dict = {
     label: '主選單',
     editor: '編輯器',
     nodes: '節點',
+    learn: '學習',
     teaching: '教學',
     ship: '上線',
     docs: '文件',
@@ -80,6 +81,50 @@ export const zh: Dict = {
     filterLabel: '依類別篩選節點',
     reference: '開啟節點參考',
   },
+  learn: {
+    title: '打開模型，看著它學 AI。',
+    lead: '能點開來看，模型就不再是黑盒子。CodefyUI 讓你看到每一層對數字做了什麼，學生是從眼前這次執行學起，而不是從一張示意圖。',
+    studentsTitle: '學生的第一個小時',
+    students: [
+      {
+        name: '看見每個張量的形狀',
+        body: '執行一張圖，點任何一個節點。檢視器會列出輸入與輸出的形狀、dtype、最小值、最大值與平均值，變動的格子會上色。',
+      },
+      {
+        name: '執行真的範例',
+        body: '從範例庫開啟一張能動的圖，從 MNIST 上的 CNN 到本機 RAG 都有，先原樣執行，再動手改。',
+      },
+      {
+        name: '只改一處，再比較',
+        body: '改一個參數再執行一次。只有那個節點和它之後的節點會重跑，先前的執行都留在執行紀錄面板裡。',
+      },
+      {
+        name: '請 Copilot 解釋',
+        body: '在詢問模式下，Copilot 會讀取目前開啟的圖並解釋它在做什麼，而且無法修改畫布。',
+      },
+    ],
+    teachersTitle: '老師能得到什麼',
+    teachers: [
+      {
+        name: '教學外掛',
+        body: '依課本單元逐章對應的外掛包，Edu 節點把一個概念拆成一列列有名字的步驟。',
+      },
+      {
+        name: '一台伺服器，或每人一套',
+        body: '在區域網路上讓全班共用一個執行個體，或在每台筆電各裝一套。共用的執行個體沒有學生帳號，請先讀共用執行個體指南。',
+      },
+      {
+        name: '用 git 專案發作業',
+        body: '把一份實作作業做成專案儲存庫發下去。學生 clone 之後用 cdui start --project 開啟，cdui project restore 會裝好它固定的外掛。',
+      },
+      {
+        name: '留在教室裡的模型',
+        body: '把 Copilot 指向本機的 OpenAI 相容伺服器，例如 Ollama 或 LM Studio，提示與圖就送到你自己的硬體上的模型，而不是雲端服務。',
+      },
+    ],
+    sharedGuide: '共用執行個體',
+    projectsGuide: '專案目錄',
+  },
   teaching: {
     title: '為教學而生。',
     lead: 'CodefyUI 在教室裡長大。外掛包依照教科書逐章對應，每個 Edu 節點把一個觀念拆成具名的步驟，由教學檢視器一列一列呈現。',
@@ -117,7 +162,7 @@ export const zh: Dict = {
       },
       {
         name: '放進 git',
-        body: '版本控制分頁可以在專案目錄上暫存、提交、切換分支、pull 與 push，不必離開編輯器。',
+        body: '一個專案就是一個 git 儲存庫。圖會存成資料夾，每個節點一個檔案，所以 diff 直接指出改了哪個參數。版本控制分頁可以暫存、提交、切換分支、pull 與 push，不必離開編輯器。',
         link: 'usage/source-control',
       },
       {
@@ -131,7 +176,7 @@ export const zh: Dict = {
   },
   examples: {
     title: '從一張已經能動的圖開始。',
-    lead: '範例圖會以分頁開啟。先原樣執行，再把它拆開來看。',
+    lead: '範例圖會以分頁開啟。範例庫依你想做的事加上標籤，實用範例排在最前面。先原樣執行，再把它拆開來看。',
     groups: [
       {
         name: '模型架構',
@@ -144,13 +189,13 @@ export const zh: Dict = {
         name: '動手做',
         items: [
           '在 MNIST 上訓練 CNN',
-          '在 CIFAR-10 上訓練 ResNet-18',
+          '找出合適的學習率',
+          '切分資料並檢查洩漏',
+          '五個種子：平均與離散',
+          '凍結骨幹做遷移學習',
           'king − man + woman ≈ queen',
           '完全本機的 RAG',
-          '在 TinyStories 上預訓練語言模型',
           '在數字上做前向擴散',
-          '專家混合路由',
-          '在 PushWorld 上訓練 VLA',
         ],
       },
     ],
@@ -161,7 +206,7 @@ export const zh: Dict = {
     lead: '繼承 BaseNode、宣告連接埠與參數，把檔案放進 custom_nodes。重新載入後，它就會以自己的卡片出現在節點庫中。',
     pluginsTitle: '外掛',
     pluginsBody: '從外掛中心或終端機安裝外掛包。第三方外掛來自 GitHub，固定到特定 commit，並在載入前先經過檢查。',
-    copilot: '社群外掛 Graph Copilot 可以透過聊天建立與修改圖，支援 OpenAI、Claude、OpenRouter 或本機模型。',
+    copilot: '官方外掛 Copilot 是側邊面板裡的代理。它遵循 Agent Skills，能建立與修改圖，並且只在你核准後才執行，支援 OpenAI、ChatGPT、Claude、OpenRouter 或本機模型。',
     template: 'Fork 外掛範本',
     customDocs: '自訂節點指南',
   },
