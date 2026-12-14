@@ -11,7 +11,9 @@ const cards = [
 ];
 const b = await chromium.launch();
 for (const c of cards) {
-  const html = tpl.replace('__LANG__', c.lang).replace('__TITLE__', c.title).replace('__FOOT__', c.foot).replace('__GRID__', grid).replace('__VIZ__', viz).replace('var(--fs,92px)', c.fs);
+  const html = tpl.replace('__LOCALE__', c.lang === 'zh' ? 'zh-Hant' : c.lang)
+    .replace('__LANG__', c.lang).replace('__TITLE__', c.title).replaceAll('__FOOT__', c.foot)
+    .replace('__GRID__', grid).replace('__VIZ__', viz).replace('var(--fs,92px)', c.fs);
   const f = new URL(`./_${c.lang}.html`, import.meta.url);
   writeFileSync(f, html);
   const p = await b.newPage({ viewport: { width: 1200, height: 630 } });
